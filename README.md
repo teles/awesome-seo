@@ -110,6 +110,7 @@
 - [AHrefs](https://ahrefs.com) - Backlinks searcher and SEO reporter. 💰
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Open-source tool that vets backlink quality and detects spam patterns. 🔓
 - [CallAI Tools](https://callaiapi.com/en/tools) - 100+ free client-side webmaster and SEO tools. 🆓
+- [Construct Computer Domain Authority Checker](https://construct.computer/tools/domain-authority-checker/) - Free Ahrefs Domain Rating, Tranco rank and domain age for up to 5 sites at once. 🆓
 - [CrawlGraph](https://crawlgraph.com) - Backlink analysis and competitor research. 💵
 - [DR Checker](https://dr-checker.com/) - Check Ahrefs Domain Rating for any domain, free. 🆓
 - [Keywordtool.io](http://keywordtool.io/) - Keyword search tool for Google, YouTube, App Store, and Bing. 💵
@@ -132,6 +133,7 @@
 - [Aarunya Schema Generator](https://aarunyaapps.com/schema-generator) - JSON-LD schema generator. 💵
 - [BrainFeed Schema Generators](https://brainfeedsolutions.com/tools/schema-markup-generator) - Free JSON-LD generators with rich-result eligibility guidance. 🆓
 - [CohesionStack Link Preview](https://www.cohesionstack.com/link-preview) - Free Open Graph and social card preview checker. 🆓
+- [Construct Computer Link Preview Checker](https://construct.computer/tools/link-preview-checker/) - Free link preview score for iMessage, X, Discord, WhatsApp, Slack, LinkedIn and more, with the tags to fix. 🆓
 - [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) - Instantly generate FAQ structured data to improve your click-through rate. 🆓
 - [Formgong Review Schema Generator](https://formgong.com/en/tools/review-schema-generator/) - Free JSON-LD review schema generator. 🆓
 - [GeoImageTagger](https://geoimagetagger.com/) - AI photo geotagging and EXIF metadata for local SEO. 💵
