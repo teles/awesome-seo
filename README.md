@@ -73,6 +73,7 @@
 - [Orkkid AI Citation Checker](https://orkkid.com/tools/ai-citation-checker) - Free tool that tests ChatGPT and Perplexity citations in real time. 🆓
 - [PageLens AI Crawler Checker](https://pagelens.io/tools/ai-crawler-checker) - Free checker for GPTBot, ClaudeBot and PerplexityBot access. 🆓
 - [PromptEden](https://www.prompteden.com) - Monitor brand mentions across ChatGPT, Claude and Gemini. 💵
+- [ProofOfCite](https://proofofcite.com/tools/ai-crawler-checker) - Free no-login AI crawler, Cloudflare WAF 403, non-JS HTML and /llms.txt validator. 🆓
 - [RankAgent](https://www.therankagent.com/tools/ai-crawler-checker) - Free AI crawler checker, llms.txt generator and schema generator. 🆓
 - [readable-by-ai](https://github.com/vladIDH/readable-by-ai) - Open-source checker for AI crawler access, JS-only content and schema. 🔓
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
