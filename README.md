@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [ALink On-Page SEO Checker](https://tools.alinkgram.com/on-page-seo-checker/) - Free browser-based on-page SEO check for title, headings, meta tags, canonical URLs and related markup. 🆓
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓

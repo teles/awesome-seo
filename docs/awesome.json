@@ -1,8 +1,8 @@
 {
   "title": "Awesome SEO",
   "description": "A curated list of SEO tools",
-  "lastUpdated": "2026-10-31T19:20:21.088Z",
-  "totalTools": 128,
+  "lastUpdated": "2026-12-01T21:14:03.367Z",
+  "totalTools": 129,
   "categories": [
     "AI Visibility and GEO",
     "Accessibility and Compliance",
@@ -55,6 +55,12 @@
       "url": "https://github.com/TryGeoSuite/ai-crawler-bots",
       "description": "CLI and GitHub Action that audit AI-crawler access. 🔓",
       "category": "AI Visibility and GEO"
+    },
+    {
+      "name": "ALink On-Page SEO Checker",
+      "url": "https://tools.alinkgram.com/on-page-seo-checker/",
+      "description": "Free browser-based on-page SEO check for title, headings, meta tags, canonical URLs and related markup. 🆓",
+      "category": "Analysis and Site Auditing"
     },
     {
       "name": "Alt Audit",
