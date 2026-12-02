@@ -25,6 +25,7 @@
 - [Mydentify](https://mydentify.com/tools) - Free technical-SEO tools for sitemap health, crawler access and more. 🆓
 - [NoindexWatch](https://noindexwatch.com/tools) - Free noindex, robots.txt and AI-bot access checkers. 🆓
 - [OptimalUX](https://optimalux.com/seo-patching) - Real-time SEO patching and A/B testing for flawless web experiments. 💵
+- [PageAudit Local](https://github.com/truongnguyen217011-ai/pageaudit-local) - Open-source, 100% offline browser-local technical SEO, OpenGraph, WCAG 2.1 accessibility, performance, and security auditor (36 checks) with live SERP/social previews and DOM capture bookmarklet. 🔓
 - [PasteZap Sitemap Validator](https://pastezap.com/tools/xml-sitemap-validator/) - Free XML sitemap validator. 🆓
 - [pSEOlint](https://pseolint.dev) - Programmatic-SEO auditor with SpamBrain and AEO checks. 💵
 - [Quietwatch Noindex Checker](https://quietwatch.app/tools/noindex-checker) - Free noindex checker inspecting meta, headers, redirects and X-Robots-Tag. 🆓
