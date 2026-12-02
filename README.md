@@ -126,6 +126,7 @@
 - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Test your website's performance and get optimization tips. 🆓
 - [GTMetrix](https://gtmetrix.com/) - Measure your site’s Page Load Time, Total Page Size, and Total Requests. 💵
 - [Loader.io](https://loader.io/) - Cloud-based load testing. 💵
+- [PageSpeed & Lighthouse Audit](https://apify.com/rinveta/pagespeed-lighthouse-audit) - Bulk Lighthouse and Core Web Vitals audit for many URLs, mobile or desktop, no Google API key. Open source ([GitHub](https://github.com/Agent90ia/apify-pagespeed-lighthouse-audit)). 💵
 - [WebPageTest](http://www.webpagetest.org/) - Test your website’s performance and loading speed. 🆓
 
 ## **Rich Snippets and Structured Data**
