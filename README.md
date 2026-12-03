@@ -30,6 +30,7 @@
 - [Quietwatch Noindex Checker](https://quietwatch.app/tools/noindex-checker) - Free noindex checker inspecting meta, headers, redirects and X-Robots-Tag. 🆓
 - [RankGuru](https://ndcompany.in/tools/rankguru) - Free on-page SEO checker with competitor comparison. 🆓
 - [RankProof](https://github.com/CometWeb-io/rankproof) - Open-source SERP visibility and backlink auditor using Bing, DuckDuckGo and Mojeek. 🔓
+- [Redirect Sign-off Verifier](https://kit.chcbz.net/redirect-desk/verify-signoff.html) - Compare a merchant’s approved targets with a revised Shopify redirect CSV before import. Flags matching first hops that lead to loops or conflicting rules in the file. Runs in the browser without uploads. 🆓
 - [Raven Tools](https://raventools.com/) - SEO software focused on site audits and rank tracking. 💰
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - Industry-leading website crawler for technical SEO audits. 💵
 - [Screpy](https://screpy.com/) - AI-assisted SEO audits, crawling, rank tracking and monitoring. 💵
