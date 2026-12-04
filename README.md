@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [Albright Labs Site Audit](https://albrightlabs.com/audits/site-audit) - Free website audit across 10 areas, including SEO, performance, security and accessibility, with no signup. 💵
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
@@ -54,6 +55,7 @@
 - [aeo-check](https://github.com/pchewlo/aeo-check) - Open-source checker for AI crawler readability across ChatGPT, Claude and Perplexity. 🔓
 - [AEOrank](https://aeorank.dev) - Deterministic Answer Engine Optimization scoring via CLI. 🔓
 - [ai-crawler-bots](https://github.com/TryGeoSuite/ai-crawler-bots) - CLI and GitHub Action that audit AI-crawler access. 🔓
+- [Albright Labs AI Visibility Check](https://albrightlabs.com/audits/ai-visibility) - Free check of what AI assistants say about a business. 🆓
 - [BotView](https://botview.app/) - Free AI crawler access checker and AI-answer recommendation tool. 🆓
 - [ChatGPT Citation Checker](https://github.com/lourdespaul/chatgpt-citation-checker) - Python script that checks whether ChatGPT names your company. 🔓
 - [citable](https://github.com/WorkSmartAI-alt/citable) - CLI that audits AI search visibility and SEO. 🔓
@@ -83,6 +85,7 @@
 
 ## **Accessibility and Compliance**
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
+- [Albright Labs Accessibility Audit](https://albrightlabs.com/audits/accessibility-audit) - Free WCAG accessibility audit for a website. 🆓
 - [Alt Audit](https://altaudit.com) - AI alt-text and WCAG compliance tool for WordPress. 💵
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Accessibility testing tools by Deque. 💵
 - [PageGuard](https://pageguard.org/) - Website health scanner for accessibility, SEO and performance. 💵
@@ -130,6 +133,7 @@
 
 ## **Rich Snippets and Structured Data**
 - [Aarunya Schema Generator](https://aarunyaapps.com/schema-generator) - JSON-LD schema generator. 💵
+- [Albright Labs Schema Checker](https://albrightlabs.com/audits/schema-checker) - Free structured data audit for any page. 🆓
 - [BrainFeed Schema Generators](https://brainfeedsolutions.com/tools/schema-markup-generator) - Free JSON-LD generators with rich-result eligibility guidance. 🆓
 - [CohesionStack Link Preview](https://www.cohesionstack.com/link-preview) - Free Open Graph and social card preview checker. 🆓
 - [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) - Instantly generate FAQ structured data to improve your click-through rate. 🆓
