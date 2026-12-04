@@ -40,6 +40,7 @@
 - [SEOMathLab](https://seomathlab.com/) - 67+ free SEO calculators (traffic forecast, ROI, budget, content planning). 🆓
 - [SEOPeek](https://seopeek.web.app) - Lightweight SEO audit API with 20 checks. 💵
 - [Sempite](https://sempite.com/tools/site-audit) - Free site audit covering crawlability, on-page, speed, structured data and AI readiness. 🆓
+- [SEOpen](https://github.com/SEOpen/seopen) - Open-source SEO platform with rank tracking, site audits, Search Console, backlinks, AI visibility and an MCP server. 🔓
 - [Shipwork](https://shipwork.io/) - Inspect your site the way Google and AI crawlers see it, with 83 free checks. 💵
 - [squirrelscan](https://squirrelscan.com/) - Website QA/audit CLI for coding agents, with 295+ rules and exact fixes. 🔓
 - [Superflow](https://usesuperflow.ai/) - AI QA review agents for websites, with free SEO and meta utilities. 💵
