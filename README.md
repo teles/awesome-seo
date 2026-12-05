@@ -104,6 +104,7 @@
 - [Applinks Documentation](http://applinks.org/documentation/) - Use meta tags to create deep links for your apps. 🆓
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list of open-source SEO tools. 🔓
 - [Diretrizes para Webmasters](https://support.google.com/webmasters/answer/35769) - Google guidelines for webmasters. 🆓
+- [leak-atlas](https://github.com/blackcat-seo/leak-atlas) - Verified map of 69 Google Content Warehouse leak attributes, with doc, interpretation and audit actions. 🔓
 - [Open Graph Protocol](http://opengraphprotocol.org/) - Meta tags protocol used by Facebook. 🆓
 
 ## **Keyword and Competitor Research**
