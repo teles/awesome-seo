@@ -152,6 +152,7 @@
 
 ## **Articles and eBooks**
 - 🇧🇷 [eBook O Guia Completo de SEO em 2015 e Além](http://materiais.resultadosdigitais.com.br/guia-completo-seo) - Ebook about SEO written in Portuguese.
+- 🇬🇧 [Affordable SEO Tools for Small Businesses](https://toolsranked.tech/best/budget-seo-tools/) - Free SEO toolsets and the cheapest paid plans that still cover keyword research and rank tracking, with what each low-cost plan leaves out.
 - �🇧 [AI Crawler Statistics 2026](https://www.stackscan.com/blog/ai-crawler-statistics) - Research on how many sites block GPTBot, ClaudeBot and CCBot.
 - 🇬🇧 [Faster Sites: Beyond PageSpeed Insights](https://moz.com/blog/faster-sites-beyond-pagespeed-insights) - How to make your website load faster.
 - 🇬🇧 [SEO Knowledge Base (XKnow)](https://xknow.org/vaults/seo/) - A cross-linked, agent-queryable SEO knowledge base (paid).
