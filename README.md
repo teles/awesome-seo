@@ -105,6 +105,7 @@
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list of open-source SEO tools. 🔓
 - [Diretrizes para Webmasters](https://support.google.com/webmasters/answer/35769) - Google guidelines for webmasters. 🆓
 - [Open Graph Protocol](http://opengraphprotocol.org/) - Meta tags protocol used by Facebook. 🆓
+- [search.tools](https://search.tools/) - Free directory of 100+ open-source SEO and AI-search tools (crawlers, rank trackers, SERP/keyword, GEO, MCP servers, agent skills), each linked to its repo. 🆓
 
 ## **Keyword and Competitor Research**
 - [AHrefs](https://ahrefs.com) - Backlinks searcher and SEO reporter. 💰
