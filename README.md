@@ -126,6 +126,7 @@
 - [Google PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Test your website's performance and get optimization tips. 🆓
 - [GTMetrix](https://gtmetrix.com/) - Measure your site’s Page Load Time, Total Page Size, and Total Requests. 💵
 - [Loader.io](https://loader.io/) - Cloud-based load testing. 💵
+- [StructMint PageSpeed & Lighthouse Bulk Auditor](https://apify.com/structmint/pagespeed-lighthouse-cwv-auditor) - Bulk Mobile & Desktop Google Lighthouse & Core Web Vitals (LCP, CLS, TBT, SEO) auditing with CrUX field metrics and sitemap regression watch. 💵
 - [WebPageTest](http://www.webpagetest.org/) - Test your website’s performance and loading speed. 🆓
 
 ## **Rich Snippets and Structured Data**
