@@ -132,6 +132,7 @@
 - [Aarunya Schema Generator](https://aarunyaapps.com/schema-generator) - JSON-LD schema generator. 💵
 - [BrainFeed Schema Generators](https://brainfeedsolutions.com/tools/schema-markup-generator) - Free JSON-LD generators with rich-result eligibility guidance. 🆓
 - [CohesionStack Link Preview](https://www.cohesionstack.com/link-preview) - Free Open Graph and social card preview checker. 🆓
+- [Digital Scholar Schema Generator](https://digitalscholar.in/schema-generator-tools/) - Free browser forms for generating Article, LocalBusiness, Organization, Product, Event, and FAQ JSON-LD. 🆓
 - [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) - Instantly generate FAQ structured data to improve your click-through rate. 🆓
 - [Formgong Review Schema Generator](https://formgong.com/en/tools/review-schema-generator/) - Free JSON-LD review schema generator. 🆓
 - [GeoImageTagger](https://geoimagetagger.com/) - AI photo geotagging and EXIF metadata for local SEO. 💵
