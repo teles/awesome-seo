@@ -88,6 +88,7 @@
 - [PageGuard](https://pageguard.org/) - Website health scanner for accessibility, SEO and performance. 💵
 - [RatedWithAI](https://ratedwithai.com) - Accessibility scanner powered by axe-core. 💵
 - [TrustYourWebsite](https://trustyourwebsite.com/eu/en) - EU compliance scanner for cookies, privacy, accessibility and security. 💰
+- [UseAITools EAA & WCAG 2.2 Checker](https://useaitools.me/tools/eaa-wcag-accessibility-checker/) - Browser-based WCAG 2.2 AA, EU EAA, and AI chatbot checker generating Shopify Dawn and WordPress HTML patches without overlay scripts (free single-page HTML check, paid batch Pro). 💵
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM. 🆓
 - [Web Accessibility Checker](https://web-accessibility-checker.com) - WCAG and EAA accessibility scanner. 💵
 
