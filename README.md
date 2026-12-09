@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [llms-txt-aeo-checker](https://github.com/ectoplasma44-beep/llms-txt-aeo-checker) - Audits robots.txt, the policy for 8 AI crawlers, sitemap.xml, llms.txt and JSON-LD in one command, with a 0-100 score. Python 3.9+ stdlib only. 🔓
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
