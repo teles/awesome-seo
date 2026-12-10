@@ -50,6 +50,7 @@
 - [Woorank](https://www.woorank.com/pt/) - Tests your website according to more than 70 SEO criteria. 💵
 
 ## **AI Visibility and GEO**
+- [A7s](https://a7s.ai/) - Web & AI analytics platform tracking 74 AI crawlers and 41 AI assistant referrers alongside 16-month GSC SEO radars, free AEO readiness audits, and a 41-tool remote MCP server. 💵
 - [AEO Toolkit](https://github.com/Advance-Labs/aeo-toolkit) - Open-source 44-check SEO/AEO audit suite with Chrome extension and npm packages. 🔓
 - [aeo-check](https://github.com/pchewlo/aeo-check) - Open-source checker for AI crawler readability across ChatGPT, Claude and Perplexity. 🔓
 - [AEOrank](https://aeorank.dev) - Deterministic Answer Engine Optimization scoring via CLI. 🔓
