@@ -68,6 +68,7 @@
 - [IndexFox](https://indexfox.ai/) - AI search visibility widget and monitoring for your brand. 💰
 - [LLM Pulse](https://llmpulse.ai) - Track brand visibility across ChatGPT, Perplexity and Gemini answers. 💵
 - [LovedByAI](https://www.lovedby.ai/) - WordPress plugin that makes pages citable by AI search engines. 💰
+- [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) - Free no-signup checker that audits robots.txt against 22 AI user-agents, live-fetches pages as OAI-SearchBot/GPTBot/ClaudeBot/PerplexityBot to catch CDN/WAF blocks, and measures JS-only text. 🆓
 - [mesure-citations](https://github.com/thomasmerlaud/mesure-citations) - Manual, privacy-first CLI to measure citation share in AI answers (FR). 🔓
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO and paid ads. 🔓
 - [Orkkid AI Citation Checker](https://orkkid.com/tools/ai-citation-checker) - Free tool that tests ChatGPT and Perplexity citations in real time. 🆓
