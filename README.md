@@ -80,6 +80,7 @@
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
 - [toprank](https://github.com/nowork-studio/toprank) - Open-source marketing and SEO skills for AI coding agents. 🔓
 - [WordPress GEO Optimizer](https://github.com/henu-wang/wordpress-geo-optimizer) - WordPress plugin that adds GEO and structured-data signals. 🔓
+- [WordPress robots.txt Generator with AI Crawler Toggles](https://odiethemes.com/tools/wordpress-robots-txt-generator/) - Free in-browser WordPress robots.txt builder with toggles for 13 AI crawlers, grouped by training, AI search and user-requested fetches. 🆓
 
 ## **Accessibility and Compliance**
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
