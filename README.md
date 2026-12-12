@@ -31,6 +31,8 @@
 - [RankGuru](https://ndcompany.in/tools/rankguru) - Free on-page SEO checker with competitor comparison. 🆓
 - [RankProof](https://github.com/CometWeb-io/rankproof) - Open-source SERP visibility and backlink auditor using Bing, DuckDuckGo and Mojeek. 🔓
 - [Raven Tools](https://raventools.com/) - SEO software focused on site audits and rank tracking. 💰
+- [SaveYourClicks GA4 MCP](https://saveyourclicks.com/mcp/google-analytics/) - Free hosted MCP server for Google Analytics 4: traffic, conversions, funnels and real-time data in AI chat. 🆓
+- [SaveYourClicks Search Console MCP](https://saveyourclicks.com/mcp/google-search-console/) - Free hosted MCP server for Google Search Console: performance, URL Inspection, AI Overviews data and a ChatGPT visibility check. 🆓
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - Industry-leading website crawler for technical SEO audits. 💵
 - [Screpy](https://screpy.com/) - AI-assisted SEO audits, crawling, rank tracking and monitoring. 💵
 - [Seobility](https://www.seobility.net/en/) - All-in-one SEO software including crawler, rank tracker, backlink checker, and reporting tools. 💵
