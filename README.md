@@ -99,6 +99,7 @@
 - [SimilarWeb](http://www.similarweb.com/) - Discover your world rank and get information about traffic and referrals. 💵
 - [SocialBu](https://socialbu.com) - Social media management and scheduling with automation. 💵
 - [The SEO Autopilot](https://the-seo-autopilot.com) - Programmatic SEO playbook and automation system. 💵
+- [YouTube Tools Hub](https://www.youtubetoolshub.com) - 52 free browser-first YouTube SEO tools (tag extractor, title A/B tester, thumbnail previewer, and 52-country CPM/RPM research) with public `llms.txt` and MCP support. 🆓
 
 ## **Documentation and Guidelines**
 - [Applinks Documentation](http://applinks.org/documentation/) - Use meta tags to create deep links for your apps. 🆓
