@@ -109,6 +109,7 @@
 ## **Keyword and Competitor Research**
 - [AHrefs](https://ahrefs.com) - Backlinks searcher and SEO reporter. 💰
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Open-source tool that vets backlink quality and detects spam patterns. 🔓
+- [Backlinks skill](https://github.com/romainsimon/backlinks-skill) - Open-source agent skill that picks sites where a project can be listed, writes each listing and checks that the links are live. 🔓
 - [CallAI Tools](https://callaiapi.com/en/tools) - 100+ free client-side webmaster and SEO tools. 🆓
 - [CrawlGraph](https://crawlgraph.com) - Backlink analysis and competitor research. 💵
 - [DR Checker](https://dr-checker.com/) - Check Ahrefs Domain Rating for any domain, free. 🆓
