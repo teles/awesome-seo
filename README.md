@@ -85,6 +85,7 @@
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
 - [Alt Audit](https://altaudit.com) - AI alt-text and WCAG compliance tool for WordPress. 💵
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Accessibility testing tools by Deque. 💵
+- [Ellisium Consent Mode v2 Check](https://ellisium.io/tools/consent-mode-check) - Free check of Google Consent Mode v2: what GA4, Ads and Meta send before consent, after Accept and after Reject. 🆓
 - [PageGuard](https://pageguard.org/) - Website health scanner for accessibility, SEO and performance. 💵
 - [RatedWithAI](https://ratedwithai.com) - Accessibility scanner powered by axe-core. 💵
 - [TrustYourWebsite](https://trustyourwebsite.com/eu/en) - EU compliance scanner for cookies, privacy, accessibility and security. 💰
