@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [12happy Free Tools](https://www.12hpy.com/tools) - Free redirect chain, SSL, DNS propagation and website down checkers, no sign-up. 🆓
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
