@@ -130,6 +130,7 @@
 
 ## **Rich Snippets and Structured Data**
 - [Aarunya Schema Generator](https://aarunyaapps.com/schema-generator) - JSON-LD schema generator. 💵
+- [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - Free page SEO and Product/Offer structured-data checks, plus product JSON-LD generation; no signup. 🆓
 - [BrainFeed Schema Generators](https://brainfeedsolutions.com/tools/schema-markup-generator) - Free JSON-LD generators with rich-result eligibility guidance. 🆓
 - [CohesionStack Link Preview](https://www.cohesionstack.com/link-preview) - Free Open Graph and social card preview checker. 🆓
 - [FAQ Schema Generator](https://foxmaya.com/tools/faq-schema-generator) - Instantly generate FAQ structured data to improve your click-through rate. 🆓
