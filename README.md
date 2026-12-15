@@ -76,6 +76,7 @@
 - [RankAgent](https://www.therankagent.com/tools/ai-crawler-checker) - Free AI crawler checker, llms.txt generator and schema generator. 🆓
 - [readable-by-ai](https://github.com/vladIDH/readable-by-ai) - Open-source checker for AI crawler access, JS-only content and schema. 🔓
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
+- [SeoByAgents](https://seobyagents.com/) - AI-visibility and competitor research through MCP, CLI and API for AI agents. 💰
 - [SGEO](https://www.sgeo.it.com/) - SEO/GEO automation platform with schema injection and AI agents. 💵
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
 - [toprank](https://github.com/nowork-studio/toprank) - Open-source marketing and SEO skills for AI coding agents. 🔓
