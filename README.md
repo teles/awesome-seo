@@ -80,6 +80,7 @@
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
 - [toprank](https://github.com/nowork-studio/toprank) - Open-source marketing and SEO skills for AI coding agents. 🔓
 - [WordPress GEO Optimizer](https://github.com/henu-wang/wordpress-geo-optimizer) - WordPress plugin that adds GEO and structured-data signals. 🔓
+- [ZeusAI](https://zeusai.pro) - Open-source 12-point AI-Search readiness & GEO auditor (`/llms.txt`, AI crawler `robots.txt`, JSON-LD, HSTS/CSP), 313-domain benchmark, CLI (`npx zeusai-audit`) and 27-tool MCP server. 🔓
 
 ## **Accessibility and Compliance**
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
