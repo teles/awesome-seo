@@ -110,6 +110,7 @@
 - [AHrefs](https://ahrefs.com) - Backlinks searcher and SEO reporter. 💰
 - [backlink-guard](https://github.com/zhuyansen/backlink-guard) - Open-source tool that vets backlink quality and detects spam patterns. 🔓
 - [CallAI Tools](https://callaiapi.com/en/tools) - 100+ free client-side webmaster and SEO tools. 🆓
+- [Cited SEO Cost Calculator](https://cited.io/tools/seo-cost-calculator) - Pick a business type and town to see local search volume, what the clicks cost as ads, and what SEO and AEO cost there. 🆓
 - [CrawlGraph](https://crawlgraph.com) - Backlink analysis and competitor research. 💵
 - [DR Checker](https://dr-checker.com/) - Check Ahrefs Domain Rating for any domain, free. 🆓
 - [Keywordtool.io](http://keywordtool.io/) - Keyword search tool for Google, YouTube, App Store, and Bing. 💵
@@ -153,6 +154,7 @@
 ## **Articles and eBooks**
 - 🇧🇷 [eBook O Guia Completo de SEO em 2015 e Além](http://materiais.resultadosdigitais.com.br/guia-completo-seo) - Ebook about SEO written in Portuguese.
 - �🇧 [AI Crawler Statistics 2026](https://www.stackscan.com/blog/ai-crawler-statistics) - Research on how many sites block GPTBot, ClaudeBot and CCBot.
+- 🇬🇧 [Who AI Cites: sources by AI app](https://cited.io/who-ai-cites/sources-by-app) - Open data (CSV, CC BY 4.0) on which sites ChatGPT, Gemini, Claude and Google's AI cite for local business questions.
 - 🇬🇧 [Faster Sites: Beyond PageSpeed Insights](https://moz.com/blog/faster-sites-beyond-pagespeed-insights) - How to make your website load faster.
 - 🇬🇧 [SEO Knowledge Base (XKnow)](https://xknow.org/vaults/seo/) - A cross-linked, agent-queryable SEO knowledge base (paid).
 - 🇬🇧 [How Online Reviews Impact Local SEO](https://www.shopify.com/retail/119916611-how-online-reviews-impact-local-seo-and-why-they-matter-to-your-bottom-line) - Explore how reviews affect local SEO.
