@@ -48,6 +48,7 @@
 - [vercel-seo-audit](https://github.com/JosephDoUrden/vercel-seo-audit) - CLI SEO audit for Next.js projects. 🔓
 - [WebsiteReady](https://websiteready.org/) - Free pre-launch website checklist with AI-readiness checks. 🆓
 - [Woorank](https://www.woorank.com/pt/) - Tests your website according to more than 70 SEO criteria. 💵
+- [XYUtil Technical SEO & GEO Suite](https://www.xyutil.com/seo-tools/en/) - 40+ free technical SEO and GEO utilities (robots.txt, XML/TXT sitemaps, canonical, hreflang, JSON-LD schema, llms.txt, and AI crawler access matrix). 🆓
 
 ## **AI Visibility and GEO**
 - [AEO Toolkit](https://github.com/Advance-Labs/aeo-toolkit) - Open-source 44-check SEO/AEO audit suite with Chrome extension and npm packages. 🔓
