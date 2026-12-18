@@ -76,7 +76,7 @@
 - [RankAgent](https://www.therankagent.com/tools/ai-crawler-checker) - Free AI crawler checker, llms.txt generator and schema generator. 🆓
 - [readable-by-ai](https://github.com/vladIDH/readable-by-ai) - Open-source checker for AI crawler access, JS-only content and schema. 🔓
 - [Relevant.ai AI Bot Access Check](https://www.gorelevant.ai/geo-tools/ai-bot-access-check) - Shows which AI crawlers robots.txt and the live server let in. 🆓
-- [Relevant.ai](https://www.gorelevant.ai) - Tracks brand visibility in ChatGPT, Gemini, Perplexity, Claude and AI Overviews with repeated sampling and confidence ranges. 💰
+- [Relevant.ai](https://www.gorelevant.ai) - Industry leaderboard for AI answers (RQ), measured with confidence ranges, plus an AI agent to climb it. 💰
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
 - [SGEO](https://www.sgeo.it.com/) - SEO/GEO automation platform with schema injection and AI agents. 💵
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
