@@ -36,6 +36,7 @@
 - [Seobility](https://www.seobility.net/en/) - All-in-one SEO software including crawler, rank tracker, backlink checker, and reporting tools. 💵
 - [seo-agent](https://github.com/dannwaneri/seo-agent) - Open-source Python agent that runs on-page SEO audits. 🔓
 - [SEO Audit Toolkit](https://github.com/hustlemarketers-art/seo-audit-toolkit) - Open-source Python sitemap crawler and Search Console overlap finder. 🔓
+- [SEOAudit Website Scanner](https://seoaudit.com.ua/en/scanner) - Free 30-second passive SEO and security scan with no signup, plus a paid in-depth audit. 💵
 - [SEO Command Center](https://github.com/testedmedia/seo-command-center) - Self-hosted SEO platform built on the DataForSEO API. 🔓
 - [SEOMathLab](https://seomathlab.com/) - 67+ free SEO calculators (traffic forecast, ROI, budget, content planning). 🆓
 - [SEOPeek](https://seopeek.web.app) - Lightweight SEO audit API with 20 checks. 💵
