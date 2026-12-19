@@ -13,6 +13,7 @@
 - [crawler-snapshot](https://github.com/reidifydesign/crawler-snapshot) - Open-source CLI that renders JavaScript SPAs and compares raw vs rendered HTML. 🔓
 - [DeepSpider](https://deepspider.ai/free-tools/) - 12 free technical SEO tools (robots.txt, sitemap, indexability, canonical, hreflang). 🆓
 - [GSC Connector](https://github.com/malaysherasia-ai/google-search-console-connector-for-claude-code) - Open-source MCP server bridging Claude and Google Search Console. 🔓
+- [gsc-custom-regex-filters](https://github.com/meyiLNET/gsc-custom-regex-filters) - Open-source RE2 regex filter collection for Google Search Console & GA4 (EN & TR) with an interactive web tool and AI agent skill. 🔓
 - [gsc-hub](https://github.com/izzipizzy/gsc-hub) - Open-source self-hosted Search Console dashboard with striking-distance and cannibalization reports. 🔓
 - [gsc-index-triage](https://github.com/sapatmohit/agent-skills/tree/main/skills/gsc-index-triage) - Open-source agent skill for Google Search Console indexing triage. 🔓
 - [GSC Indexer](https://github.com/toolsura/gsc-indexer) - CLI and GitHub Action to submit and re-index URLs via the Google Search Console API. 🔓
