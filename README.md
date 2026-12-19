@@ -160,4 +160,5 @@
 - 🇬🇧 [How to Write Great Schema Markup for Your Company](https://www.semrush.com/blog/schema-markup-for-company-corporations) - SEMrush guide on writing effective schema markup.
 - 🇬🇧 [Mastering SEO for Developers](https://www.git-tower.com/blog/seo-for-developers/) - How developers can optimize websites for SEO.
 - 🇬🇧 [The Definitive Guide to SEO for this year](https://backlinko.com/seo-this-year) - Comprehensive SEO guide for 2024.
+- 🇬🇧 [Who owns Google's first page?](https://serpwiz.com/blog/who-owns-google-first-page) - Study of 1,012 searches: YouTube is on 61% of first pages, Reddit on 49%.
 
