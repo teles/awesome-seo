@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [301 Receipt](https://boosad96.github.io/shopify-redirect-checker/) - Compares approved and final Shopify redirect CSVs and prioritises changes using Google Search Console clicks. Free, open-source and processed locally. 🔓
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
