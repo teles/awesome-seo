@@ -149,6 +149,7 @@
 - [ShareScan](https://sharescan.io/scan) - Free Open Graph / link preview scanner with public reports. 🆓
 - [Social Card Checker](https://radarmakers.com/tools/social-card-preview) - Free Open Graph social card preview. 🆓
 - [Uttily JSON-LD Generator](https://seo.uttily.com/json-ld-generator) - Free browser-based JSON-LD schema generator. 🆓
+- [Entity sameAs Finder](https://doitwithai.tools/tools/entity-sameas-finder) - Free browser-based tool to discover authoritative Wikidata, Wikipedia, and social profile URLs for Organization and Person JSON-LD `sameAs` schema. 🆓
 
 ## **Articles and eBooks**
 - 🇧🇷 [eBook O Guia Completo de SEO em 2015 e Além](http://materiais.resultadosdigitais.com.br/guia-completo-seo) - Ebook about SEO written in Portuguese.
