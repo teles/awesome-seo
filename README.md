@@ -78,6 +78,7 @@
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
 - [SGEO](https://www.sgeo.it.com/) - SEO/GEO automation platform with schema injection and AI agents. 💵
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source MCP server with 4 free zero-key local GEO/SEO audits (16 AI crawler robots.txt, llms.txt, XML sitemap, raw SSR Meta/JSON-LD/structure) and optional SupaSEO Cloud AI citation tracking. 🔓
 - [toprank](https://github.com/nowork-studio/toprank) - Open-source marketing and SEO skills for AI coding agents. 🔓
 - [WordPress GEO Optimizer](https://github.com/henu-wang/wordpress-geo-optimizer) - WordPress plugin that adds GEO and structured-data signals. 🔓
 
