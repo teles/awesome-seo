@@ -145,6 +145,7 @@
 - [Oxwyn Schema Generator](https://www.oxwynstudio.com/tools/schema-generator) - Client-side LocalBusiness JSON-LD generator. 🆓
 - [Schema.org Full List Documentation](http://schema.org/docs/full.html) - Full list of schema.org recipes for implementing structured data. 🆓
 - [SchemaForge](https://schemaforge.thememend.com) - Validated JSON-LD schema generator. 💵
+- [SEO Explorer Hub Tools](https://seoexplorerhub.com/tools/) - Free browser-based meta title and description checker, SERP preview, schema and robots.txt generators. 🆓
 - [SERP Preview](https://github.com/jawadjalal/free-growth-tools/tree/main/serp-preview) - Open-source SERP snippet preview tool. 🔓
 - [ShareScan](https://sharescan.io/scan) - Free Open Graph / link preview scanner with public reports. 🆓
 - [Social Card Checker](https://radarmakers.com/tools/social-card-preview) - Free Open Graph social card preview. 🆓
