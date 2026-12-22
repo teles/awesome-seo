@@ -48,6 +48,7 @@
 - [vercel-seo-audit](https://github.com/JosephDoUrden/vercel-seo-audit) - CLI SEO audit for Next.js projects. 🔓
 - [WebsiteReady](https://websiteready.org/) - Free pre-launch website checklist with AI-readiness checks. 🆓
 - [Woorank](https://www.woorank.com/pt/) - Tests your website according to more than 70 SEO criteria. 💵
+- [youtube-broken-link-checker](https://github.com/Timkovova/youtube-broken-link-checker) - Lightweight Python CLI to scan YouTube video descriptions for dead 404/410 affiliate links and redirect chains. 🔓
 
 ## **AI Visibility and GEO**
 - [AEO Toolkit](https://github.com/Advance-Labs/aeo-toolkit) - Open-source 44-check SEO/AEO audit suite with Chrome extension and npm packages. 🔓
