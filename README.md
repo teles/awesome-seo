@@ -87,6 +87,7 @@
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Accessibility testing tools by Deque. 💵
 - [PageGuard](https://pageguard.org/) - Website health scanner for accessibility, SEO and performance. 💵
 - [RatedWithAI](https://ratedwithai.com) - Accessibility scanner powered by axe-core. 💵
+- [Site Access Check](https://siteaccesscheck.com/) - Free WCAG 2.2 scan (axe-core in a headless browser) with EAA, BFSG and ADA context, plus a remote MCP server for AI agents. 💵
 - [TrustYourWebsite](https://trustyourwebsite.com/eu/en) - EU compliance scanner for cookies, privacy, accessibility and security. 💰
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM. 🆓
 - [Web Accessibility Checker](https://web-accessibility-checker.com) - WCAG and EAA accessibility scanner. 💵
