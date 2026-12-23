@@ -22,6 +22,7 @@
 - [Local Site Audit](https://github.com/Stephen-Psaradellis/local-site-audit) - Open-source browser extension that audits sites for technical defects. 🔓
 - [Manifold MCP](https://www.manifoldmcp.com) - Free MCP server exposing 15+ SEO tools (rankings, backlinks, keywords, GSC) to AI agents. 🆓
 - [MergeFix](https://mergefix.com) - AI agent that audits a site and ships SEO, accessibility and performance fixes as Pull Requests. 💰
+- [Mohit Goyal Broken Link Checker](https://mohitgoyal.in/tools/broken-link-checker) - Free checker that tests every link on a page and exports broken ones to CSV. 🆓
 - [Mydentify](https://mydentify.com/tools) - Free technical-SEO tools for sitemap health, crawler access and more. 🆓
 - [NoindexWatch](https://noindexwatch.com/tools) - Free noindex, robots.txt and AI-bot access checkers. 🆓
 - [OptimalUX](https://optimalux.com/seo-patching) - Real-time SEO patching and A/B testing for flawless web experiments. 💵
@@ -69,6 +70,8 @@
 - [LLM Pulse](https://llmpulse.ai) - Track brand visibility across ChatGPT, Perplexity and Gemini answers. 💵
 - [LovedByAI](https://www.lovedby.ai/) - WordPress plugin that makes pages citable by AI search engines. 💰
 - [mesure-citations](https://github.com/thomasmerlaud/mesure-citations) - Manual, privacy-first CLI to measure citation share in AI answers (FR). 🔓
+- [Mohit Goyal AI Crawler Checker](https://mohitgoyal.in/tools/ai-crawler-checker) - Free checker for 14 AI crawlers' robots.txt access plus llms.txt detection. 🆓
+- [Mohit Goyal llms.txt Generator](https://mohitgoyal.in/tools/llms-txt-generator) - Free llms.txt draft built from your sitemap's real page titles and descriptions. 🆓
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO and paid ads. 🔓
 - [Orkkid AI Citation Checker](https://orkkid.com/tools/ai-citation-checker) - Free tool that tests ChatGPT and Perplexity citations in real time. 🆓
 - [PageLens AI Crawler Checker](https://pagelens.io/tools/ai-crawler-checker) - Free checker for GPTBot, ClaudeBot and PerplexityBot access. 🆓
@@ -137,6 +140,7 @@
 - [GeoImageTagger](https://geoimagetagger.com/) - AI photo geotagging and EXIF metadata for local SEO. 💵
 - [Google Rich Results Test](https://search.google.com/test/rich-results) - Test your microdata markup and see examples. 🆓
 - [JSON-LD Schema Markup Generator](https://www.jamesdflynn.com/json-ld-schema-generator/) - A utility to build schema markup using JSON-LD. 🆓
+- [Mohit Goyal Schema Markup Generator](https://mohitgoyal.in/tools/schema-markup-generator) - Free JSON-LD generator for articles, products, FAQs, local businesses and more. 🆓
 - [nextjs-jsonld-schema](https://github.com/Aghefendi/nextjs-jsonld-schema) - Next.js library for JSON-LD structured data. 🔓
 - [ogimg.xyz](https://ogimg.xyz/) - Open Graph image generation API. 💵
 - [OmniSEO Tools](https://omniseotools.com) - 45 free client-side SEO, meta and schema utilities. 🆓
