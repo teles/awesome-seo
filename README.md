@@ -75,6 +75,8 @@
 - [PromptEden](https://www.prompteden.com) - Monitor brand mentions across ChatGPT, Claude and Gemini. 💵
 - [RankAgent](https://www.therankagent.com/tools/ai-crawler-checker) - Free AI crawler checker, llms.txt generator and schema generator. 🆓
 - [readable-by-ai](https://github.com/vladIDH/readable-by-ai) - Open-source checker for AI crawler access, JS-only content and schema. 🔓
+- [Reika GEO](https://geo.reikalabs.com/) - Free GEO audit that checks robots.txt rules for AI crawlers, llms.txt, JSON-LD and server-rendered HTML, with a GEO score and copy-paste fixes. No sign-up. 🆓
+- [Reika GEO llms.txt Generator](https://geo.reikalabs.com/en/tools/llms-txt-generator) - Free browser tool that creates an llms.txt file for a website. 🆓
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
 - [SGEO](https://www.sgeo.it.com/) - SEO/GEO automation platform with schema injection and AI agents. 💵
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
@@ -87,6 +89,7 @@
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Accessibility testing tools by Deque. 💵
 - [PageGuard](https://pageguard.org/) - Website health scanner for accessibility, SEO and performance. 💵
 - [RatedWithAI](https://ratedwithai.com) - Accessibility scanner powered by axe-core. 💵
+- [Reika Audit Contrast Checker](https://audit.reikalabs.com/en/contrast-checker) - Free WCAG color contrast checker for text and background colors. 🆓
 - [TrustYourWebsite](https://trustyourwebsite.com/eu/en) - EU compliance scanner for cookies, privacy, accessibility and security. 💰
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM. 🆓
 - [Web Accessibility Checker](https://web-accessibility-checker.com) - WCAG and EAA accessibility scanner. 💵
@@ -143,6 +146,7 @@
 - [Open Graph Debugger](https://developers.facebook.com/tools/debug/) - Debug Open Graph metadata. 🆓
 - [Open Graph Image Preview](https://imagedimensions.com/tools/og-image-preview) - Open Graph image preview and debugger. 🆓
 - [Oxwyn Schema Generator](https://www.oxwynstudio.com/tools/schema-generator) - Client-side LocalBusiness JSON-LD generator. 🆓
+- [Reika GEO JSON-LD Validator](https://geo.reikalabs.com/en/tools/json-ld-validator) - Free validator that checks JSON-LD structured data on a page. 🆓
 - [Schema.org Full List Documentation](http://schema.org/docs/full.html) - Full list of schema.org recipes for implementing structured data. 🆓
 - [SchemaForge](https://schemaforge.thememend.com) - Validated JSON-LD schema generator. 💵
 - [SERP Preview](https://github.com/jawadjalal/free-growth-tools/tree/main/serp-preview) - Open-source SERP snippet preview tool. 🔓
