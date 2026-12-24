@@ -28,6 +28,7 @@
 - [PasteZap Sitemap Validator](https://pastezap.com/tools/xml-sitemap-validator/) - Free XML sitemap validator. 🆓
 - [pSEOlint](https://pseolint.dev) - Programmatic-SEO auditor with SpamBrain and AEO checks. 💵
 - [Quietwatch Noindex Checker](https://quietwatch.app/tools/noindex-checker) - Free noindex checker inspecting meta, headers, redirects and X-Robots-Tag. 🆓
+- [RankCLI](https://rankcli.dev) - SEO and AI-search audit CLI, GitHub Action and MCP server (JS-only pages, AI crawler access, llms.txt, schema). 💵
 - [RankGuru](https://ndcompany.in/tools/rankguru) - Free on-page SEO checker with competitor comparison. 🆓
 - [RankProof](https://github.com/CometWeb-io/rankproof) - Open-source SERP visibility and backlink auditor using Bing, DuckDuckGo and Mojeek. 🔓
 - [Raven Tools](https://raventools.com/) - SEO software focused on site audits and rank tracking. 💰
