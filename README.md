@@ -101,6 +101,7 @@
 - [The SEO Autopilot](https://the-seo-autopilot.com) - Programmatic SEO playbook and automation system. 💵
 
 ## **Documentation and Guidelines**
+- [AI Crawler Tokens and robots.txt](https://geordy.ai/bot-analytics/bots) - Table of AI crawlers: purpose, and what each company says about robots.txt, with links to its own documentation. 🆓
 - [Applinks Documentation](http://applinks.org/documentation/) - Use meta tags to create deep links for your apps. 🆓
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list of open-source SEO tools. 🔓
 - [Diretrizes para Webmasters](https://support.google.com/webmasters/answer/35769) - Google guidelines for webmasters. 🆓
