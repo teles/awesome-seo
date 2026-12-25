@@ -80,6 +80,7 @@
 - [Skald Analytics](https://skaldanalytics.com/) - Open-source AI-traffic analytics from server logs (crawlers, AI reads, referrals). 🔓
 - [toprank](https://github.com/nowork-studio/toprank) - Open-source marketing and SEO skills for AI coding agents. 🔓
 - [WordPress GEO Optimizer](https://github.com/henu-wang/wordpress-geo-optimizer) - WordPress plugin that adds GEO and structured-data signals. 🔓
+- [WorthTable GEO Checker](https://worthtable.com/tools/geo-checker/) - Free, no-login GEO & AI search readiness checker auditing 25 AI/search crawlers, llms.txt, JSON-LD and citable content density. 🆓
 
 ## **Accessibility and Compliance**
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
