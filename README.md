@@ -152,8 +152,11 @@
 
 ## **Articles and eBooks**
 - 🇧🇷 [eBook O Guia Completo de SEO em 2015 e Além](http://materiais.resultadosdigitais.com.br/guia-completo-seo) - Ebook about SEO written in Portuguese.
+- 🇩🇪 [Meldungen der Search Console: erklärt und gelöst](https://projectstation.de/fix) - Guide to Google Search Console messages written in German.
+- 🇦🇪 [رسائل Search Console: الشرح والحلول](https://projectstation.net/ar/fix) - Guide to Google Search Console messages written in Arabic.
 - �🇧 [AI Crawler Statistics 2026](https://www.stackscan.com/blog/ai-crawler-statistics) - Research on how many sites block GPTBot, ClaudeBot and CCBot.
 - 🇬🇧 [Faster Sites: Beyond PageSpeed Insights](https://moz.com/blog/faster-sites-beyond-pagespeed-insights) - How to make your website load faster.
+- 🇬🇧 [Search Console Messages Explained and Fixed](https://projectstation.net/fix) - What each Page indexing and Core Web Vitals message means, whether it is a problem, and how to fix it.
 - 🇬🇧 [SEO Knowledge Base (XKnow)](https://xknow.org/vaults/seo/) - A cross-linked, agent-queryable SEO knowledge base (paid).
 - 🇬🇧 [How Online Reviews Impact Local SEO](https://www.shopify.com/retail/119916611-how-online-reviews-impact-local-seo-and-why-they-matter-to-your-bottom-line) - Explore how reviews affect local SEO.
 - 🇬🇧 [How to Rank in 2018: The SEO Checklist](https://moz.com/blog/rank-in-2018-seo-checklist) - SEO checklist for ranking in Google.
