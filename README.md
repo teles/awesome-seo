@@ -75,6 +75,8 @@
 - [PageLens AI Crawler Checker](https://pagelens.io/tools/ai-crawler-checker) - Free checker for GPTBot, ClaudeBot and PerplexityBot access. 🆓
 - [PromptEden](https://www.prompteden.com) - Monitor brand mentions across ChatGPT, Claude and Gemini. 💵
 - [RankAgent](https://www.therankagent.com/tools/ai-crawler-checker) - Free AI crawler checker, llms.txt generator and schema generator. 🆓
+- [RankCLI AI Crawler Access Checker](https://rankcli.dev/tools/ai-crawler-access) - Free checker that fetches a page as each AI crawler and flags CDN 403s. 🆓
+- [RankCLI AI Visibility Check](https://rankcli.dev/tools/ai-visibility) - Free check of which brands and pages ChatGPT, Claude, Gemini and Perplexity cite. 🆓
 - [readable-by-ai](https://github.com/vladIDH/readable-by-ai) - Open-source checker for AI crawler access, JS-only content and schema. 🔓
 - [SEO for AI](https://getseoforai.com/) - Audit and improve how AI search engines read and cite your site. 💵
 - [SGEO](https://www.sgeo.it.com/) - SEO/GEO automation platform with schema injection and AI agents. 💵
