@@ -59,6 +59,7 @@
 - [citable](https://github.com/WorkSmartAI-alt/citable) - CLI that audits AI search visibility and SEO. 🔓
 - [Cited By AI](https://citedbyai.info) - Block-level AI citation auditing across a 28-module rubric. 💵
 - [Click Coded AI Visibility Check](https://clickcoded.com/ai-visibility-check-free/) - Free AI-crawler visibility checker with generated fix files. 🆓
+- [Cloudflare Edge Shield](https://github.com/pluginmd/cloudflare-edge-shield) - Open-source Cloudflare Workers edge anti-scraping shield that blocks spoofed bots and scrapers at 0ms while keeping 0ms network-verified access for Googlebot, AI Search/Assistant/Agent bots, PageSpeed, and llms.txt/ARD manifests. 🔓
 - [Foglift](https://foglift.io) - SEO and GEO analyzer with monitoring, API, CLI and MCP. 💵
 - [geo-audit](https://github.com/bln-design/geo-audit) - Open-source single-file GEO auditor (AI crawler access, schema, E-E-A-T). 🔓
 - [geolint](https://github.com/iliasabk/geolint) - "ESLint for AI search": audits AI-crawler access, llms.txt, schema and citability. 🔓
