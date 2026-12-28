@@ -31,6 +31,7 @@
 - [RankGuru](https://ndcompany.in/tools/rankguru) - Free on-page SEO checker with competitor comparison. 🆓
 - [RankProof](https://github.com/CometWeb-io/rankproof) - Open-source SERP visibility and backlink auditor using Bing, DuckDuckGo and Mojeek. 🔓
 - [Raven Tools](https://raventools.com/) - SEO software focused on site audits and rank tracking. 💰
+- [SchemaPeek](https://chromewebstore.google.com/detail/schemapeek-free-seo-audit/oajembmgegfkcnidgobkhdaiddcbggmb) - Free, no-login Chrome side-panel extension for on-page SEO audits (headings, meta/SERP preview, broken link checker separating blocked vs 404s, JSON-LD/microdata schema, hreflang, redirects, robots.txt, and CSV/Markdown/JSON export). 🆓
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/) - Industry-leading website crawler for technical SEO audits. 💵
 - [Screpy](https://screpy.com/) - AI-assisted SEO audits, crawling, rank tracking and monitoring. 💵
 - [Seobility](https://www.seobility.net/en/) - All-in-one SEO software including crawler, rank tracker, backlink checker, and reporting tools. 💵
