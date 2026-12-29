@@ -54,7 +54,7 @@
 - [aeo-check](https://github.com/pchewlo/aeo-check) - Open-source checker for AI crawler readability across ChatGPT, Claude and Perplexity. 🔓
 - [AEOrank](https://aeorank.dev) - Deterministic Answer Engine Optimization scoring via CLI. 🔓
 - [ai-crawler-bots](https://github.com/TryGeoSuite/ai-crawler-bots) - CLI and GitHub Action that audit AI-crawler access. 🔓
-- [Blazly](https://www.blazly.ai) - Tracks a brand in ChatGPT, Gemini, Claude, Grok and AI Overviews, audits the site, fixes issues and publishes blogs. 💵
+- [Blazly](https://www.blazly.ai) - Tracks a brand in ChatGPT, Gemini, Claude, Grok and AI Overviews, audits the site, fixes issues and publishes blogs. 💰
 - [BotView](https://botview.app/) - Free AI crawler access checker and AI-answer recommendation tool. 🆓
 - [ChatGPT Citation Checker](https://github.com/lourdespaul/chatgpt-citation-checker) - Python script that checks whether ChatGPT names your company. 🔓
 - [citable](https://github.com/WorkSmartAI-alt/citable) - CLI that audits AI search visibility and SEO. 🔓
