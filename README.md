@@ -7,6 +7,7 @@
 ---
 
 ## **Analysis and Site Auditing**
+- [Ameer Muavia SEO Tools](https://ameermuavia.net/seo-tools) - 100 free tools for keywords, content, technical SEO, schema and reporting. No account, and most run in the browser. 🆓
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
