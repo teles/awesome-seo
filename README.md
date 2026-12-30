@@ -4,6 +4,8 @@
 
 **Legend:** 🔓 open source · 🆓 free · 💵 freemium (free + paid plans) · 💰 paid
 
+**Contributing:** pull requests opened by AI are not accepted and are closed without review. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening one.
+
 ---
 
 ## **Analysis and Site Auditing**
