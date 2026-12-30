@@ -84,6 +84,7 @@
 - [WordPress GEO Optimizer](https://github.com/henu-wang/wordpress-geo-optimizer) - WordPress plugin that adds GEO and structured-data signals. 🔓
 
 ## **Accessibility and Compliance**
+- [Accessibility Checker - WCAG Audit with axe-core](https://apify.com/cardine-labs/accessibility-checker) - Apify Actor that checks pages against WCAG 2.0, 2.1 and 2.2 (A/AA) with axe-core and lists violations by impact. 💵
 - [AccessScore](https://accessscore.autonomous-claude.com/) - Accessibility checker that flags WCAG issues with SEO impact. 💵
 - [Alt Audit](https://altaudit.com) - AI alt-text and WCAG compliance tool for WordPress. 💵
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Accessibility testing tools by Deque. 💵
