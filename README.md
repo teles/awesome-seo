@@ -47,6 +47,7 @@
 - [Superflow](https://usesuperflow.ai/) - AI QA review agents for websites, with free SEO and meta utilities. 💵
 - [Toadstone](https://github.com/spcaeo/toadstone) - Open-source self-hosted SEO crawler with 220+ checks, JS rendering and MCP. 🔓
 - [Ubersuggest](https://ubersuggest.com/) - Free SEO tool specializing in generating keyword ideas. 💵
+- [URL Status & Redirect Chain Checker for SEO Migrations](https://apify.com/cardine-labs/url-status-redirect-checker) - Apify Actor that checks status codes and full redirect chains for URL lists or sitemaps, useful after site migrations. 💵
 - [vercel-seo-audit](https://github.com/JosephDoUrden/vercel-seo-audit) - CLI SEO audit for Next.js projects. 🔓
 - [WebsiteReady](https://websiteready.org/) - Free pre-launch website checklist with AI-readiness checks. 🆓
 - [Woorank](https://www.woorank.com/pt/) - Tests your website according to more than 70 SEO criteria. 💵
@@ -121,6 +122,7 @@
 - [SemRush](http://www.semrush.com/) - Comprehensive tool for analyzing website keywords. 💵
 - [SERP to Prompt Writer](https://github.com/aivrar/serp-to-prompt-writer) - Open-source desktop app that scrapes SERPs and generates AI writing prompts. 🔓
 - [SiteData](https://sitedata.dev/) - Reverse-AdSense and ad-intelligence research. 💰
+- [Tech Stack Detector — BuiltWith & Wappalyzer Alternative](https://apify.com/cardine-labs/tech-stack-detector) - Apify Actor that detects a site's CMS, e-commerce platform, analytics, frameworks, CDN and hosting, with evidence. 💵
 - [ZensInk](https://github.com/ZensInk/zens-ink-seo-package) - Free CLI toolkit for keyword research and technical audits. 🔓
 
 ## **Performance and Speed**
