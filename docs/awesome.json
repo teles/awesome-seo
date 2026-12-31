@@ -1,8 +1,8 @@
 {
   "title": "Awesome SEO",
   "description": "A curated list of SEO tools",
-  "lastUpdated": "2026-12-31T12:07:17.047Z",
-  "totalTools": 121,
+  "lastUpdated": "2026-12-31T12:11:36.641Z",
+  "totalTools": 133,
   "categories": [
     "AI Visibility and GEO",
     "Accessibility and Compliance",
@@ -117,6 +117,12 @@
       "category": "Analysis and Site Auditing"
     },
     {
+      "name": "Bulk Redirect Checker",
+      "url": "https://bealinawaz.com/tools/redirect-checker/",
+      "description": "Free tool that checks up to 100 URLs at once for 404s, 302s, redirect chains and loops, with CSV export. 🆓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
       "name": "Buzzsumo",
       "url": "https://app.buzzsumo.com",
       "description": "Analyze which content performs best for any topic or competition. 💵",
@@ -201,6 +207,12 @@
       "category": "Keyword and Competitor Research"
     },
     {
+      "name": "Elmo",
+      "url": "https://github.com/elmohq/elmo",
+      "description": "Open-source, self-hostable platform that tracks how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention and cite your brand. 🔓",
+      "category": "AI Visibility and GEO"
+    },
+    {
       "name": "Foglift",
       "url": "https://foglift.io",
       "description": "SEO and GEO analyzer with monitoring, API, CLI and MCP. 💵",
@@ -255,6 +267,12 @@
       "category": "Rich Snippets and Structured Data"
     },
     {
+      "name": "Google Trends Compare (Bulk)",
+      "url": "https://carlos-calatayud.github.io/gtrends-compare/",
+      "description": "Apify tool that compares up to 100 keywords on a single Google Trends 0-100 scale, paid per keyword. 💰",
+      "category": "Keyword and Competitor Research"
+    },
+    {
       "name": "GSC Connector",
       "url": "https://github.com/malaysherasia-ai/google-search-console-connector-for-claude-code",
       "description": "Open-source MCP server bridging Claude and Google Search Console. 🔓",
@@ -264,6 +282,12 @@
       "name": "GSC Indexer",
       "url": "https://github.com/toolsura/gsc-indexer",
       "description": "CLI and GitHub Action to submit and re-index URLs via the Google Search Console API. 🔓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
+      "name": "gsc-custom-regex-filters",
+      "url": "https://github.com/meyiLNET/gsc-custom-regex-filters",
+      "description": "Open-source RE2 regex filter collection for Google Search Console and GA4 with an interactive web tool and AI agent skill. 🔓",
       "category": "Analysis and Site Auditing"
     },
     {
@@ -303,9 +327,21 @@
       "category": "Keyword and Competitor Research"
     },
     {
+      "name": "Kinetix ScholarlyArticle Schema Generator",
+      "url": "https://kinetix.software/tools/scholarly-article-schema",
+      "description": "Free browser-based generator for ScholarlyArticle JSON-LD and Google Scholar citation_* meta tags, with DOI lookup via Crossref. 🆓",
+      "category": "Rich Snippets and Structured Data"
+    },
+    {
       "name": "KinetixSEO",
       "url": "https://kinetixseo.com/",
       "description": "On-page and GEO SEO checker that ranks findings by impact vs. effort. 💵",
+      "category": "Analysis and Site Auditing"
+    },
+    {
+      "name": "legends-geogrid",
+      "url": "https://github.com/avalonreset/legends-geogrid",
+      "description": "Open-source Google Maps local rank grid tracker with Street View signage audits and vector PDF reports. 🔓",
       "category": "Analysis and Site Auditing"
     },
     {
@@ -411,6 +447,12 @@
       "category": "Rich Snippets and Structured Data"
     },
     {
+      "name": "one-hop",
+      "url": "https://synapsereality.io/open-source/one-hop/",
+      "description": "Open-source CLI and GitHub Action that checks every redirect in a site-move map resolves in one permanent hop to a live page. 🔓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
       "name": "Open Graph Debugger",
       "url": "https://developers.facebook.com/tools/debug/",
       "description": "Debug Open Graph metadata. 🆓",
@@ -463,6 +505,12 @@
       "url": "https://pagelens.io/tools/ai-crawler-checker",
       "description": "Free checker for GPTBot, ClaudeBot and PerplexityBot access. 🆓",
       "category": "AI Visibility and GEO"
+    },
+    {
+      "name": "PageUtil Sitemap Comparison",
+      "url": "https://pageutil.com/sitemap-compare/",
+      "description": "Free tool that compares XML sitemaps to find added, removed and metadata-changed URLs. 🆓",
+      "category": "Analysis and Site Auditing"
     },
     {
       "name": "PasteZap Sitemap Validator",
@@ -525,6 +573,12 @@
       "category": "AI Visibility and GEO"
     },
     {
+      "name": "Robots.txt Tester",
+      "url": "https://thedevtoolset.com/tools/robots-txt-tester/",
+      "description": "Free tool that tests batches of URLs against Googlebot, GPTBot, ClaudeBot and other crawlers and shows the rule line behind each verdict. 🆓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
       "name": "Schema.org Full List Documentation",
       "url": "http://schema.org/docs/full.html",
       "description": "Full list of schema.org recipes for implementing structured data. 🆓",
@@ -547,6 +601,12 @@
       "url": "https://screpy.com/",
       "description": "AI-assisted SEO audits, crawling, rank tracking and monitoring. 💵",
       "category": "Analysis and Site Auditing"
+    },
+    {
+      "name": "SearchApi",
+      "url": "https://www.searchapi.io/",
+      "description": "Real-time SERP API returning Google (web, Maps, Shopping, News), Bing, YouTube and Amazon results as structured JSON, with an official MCP server. 💵",
+      "category": "Keyword and Competitor Research"
     },
     {
       "name": "Sempite",
@@ -627,6 +687,12 @@
       "category": "Analysis and Site Auditing"
     },
     {
+      "name": "ShoutingToad",
+      "url": "https://github.com/NDcompany/ShoutingToad",
+      "description": "Open-source SEO crawler for Windows, macOS and Linux with 470+ checks, as a desktop app and a CLI. 🔓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
       "name": "SimilarWeb",
       "url": "http://www.similarweb.com/",
       "description": "Discover your world rank and get information about traffic and referrals. 💵",
@@ -667,6 +733,12 @@
       "url": "https://usesuperflow.ai/",
       "description": "AI QA review agents for websites, with free SEO and meta utilities. 💵",
       "category": "Analysis and Site Auditing"
+    },
+    {
+      "name": "Superpixel",
+      "url": "https://superpixel.run",
+      "description": "Free open-source Chrome extension that reveals a site's marketing tags, ad-account IDs and the ads it runs in public ad libraries. 🔓",
+      "category": "Keyword and Competitor Research"
     },
     {
       "name": "The SEO Autopilot",
