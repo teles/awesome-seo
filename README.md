@@ -29,6 +29,7 @@
 - [NoindexWatch](https://noindexwatch.com/tools) - Free noindex, robots.txt and AI-bot access checkers. 🆓
 - [one-hop](https://synapsereality.io/open-source/one-hop/) - Open-source CLI and GitHub Action that checks every redirect in a site-move map resolves in one permanent hop to a live page. 🔓
 - [OptimalUX](https://optimalux.com/seo-patching) - Real-time SEO patching and A/B testing for flawless web experiments. 💵
+- [PageUtil Sitemap Comparison](https://pageutil.com/sitemap-compare/) - Free tool that compares XML sitemaps to find added, removed and metadata-changed URLs. 🆓
 - [PasteZap Sitemap Validator](https://pastezap.com/tools/xml-sitemap-validator/) - Free XML sitemap validator. 🆓
 - [pSEOlint](https://pseolint.dev) - Programmatic-SEO auditor with SpamBrain and AEO checks. 💵
 - [Quietwatch Noindex Checker](https://quietwatch.app/tools/noindex-checker) - Free noindex checker inspecting meta, headers, redirects and X-Robots-Tag. 🆓
