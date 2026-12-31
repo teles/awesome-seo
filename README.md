@@ -21,6 +21,7 @@
 - [gsc-index-triage](https://github.com/sapatmohit/agent-skills/tree/main/skills/gsc-index-triage) - Open-source agent skill for Google Search Console indexing triage. 🔓
 - [GSC Indexer](https://github.com/toolsura/gsc-indexer) - CLI and GitHub Action to submit and re-index URLs via the Google Search Console API. 🔓
 - [KinetixSEO](https://kinetixseo.com/) - On-page and GEO SEO checker that ranks findings by impact vs. effort. 💵
+- [legends-geogrid](https://github.com/avalonreset/legends-geogrid) - Open-source Google Maps local rank grid tracker with Street View signage audits and vector PDF reports. 🔓
 - [LinkBunny](https://getlinkbunny.com/tools/indexability-checker) - Free indexability and nofollow link checkers. 🆓
 - [Local Site Audit](https://github.com/Stephen-Psaradellis/local-site-audit) - Open-source browser extension that audits sites for technical defects. 🔓
 - [Manifold MCP](https://www.manifoldmcp.com) - Free MCP server exposing 15+ SEO tools (rankings, backlinks, keywords, GSC) to AI agents. 🆓
