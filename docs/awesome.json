@@ -1,8 +1,8 @@
 {
   "title": "Awesome SEO",
   "description": "A curated list of SEO tools",
-  "lastUpdated": "2026-12-31T12:11:36.641Z",
-  "totalTools": 133,
+  "lastUpdated": "2026-12-31T16:10:37.301Z",
+  "totalTools": 136,
   "categories": [
     "AI Visibility and GEO",
     "Accessibility and Compliance",
@@ -79,6 +79,12 @@
       "url": "http://applinks.org/documentation/",
       "description": "Use meta tags to create deep links for your apps. 🆓",
       "category": "Documentation and Guidelines"
+    },
+    {
+      "name": "Arabic SEO Checker",
+      "url": "https://github.com/sonoa-agency/arabic-seo-checker",
+      "description": "Open-source checker for Arabic pages: RTL direction, hreflang/x-default, Arabic title and description length, canonical, noindex. 🔓",
+      "category": "Analysis and Site Auditing"
     },
     {
       "name": "Awesome Open-Source SEO",
@@ -211,6 +217,12 @@
       "url": "https://github.com/elmohq/elmo",
       "description": "Open-source, self-hostable platform that tracks how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention and cite your brand. 🔓",
       "category": "AI Visibility and GEO"
+    },
+    {
+      "name": "feedcheck-core",
+      "url": "https://github.com/amunozsesma/feedcheck-core",
+      "description": "Open-source CLI that compares the prices and availability in a Google Merchant Center feed with the structured data on each product page. 🔓",
+      "category": "Rich Snippets and Structured Data"
     },
     {
       "name": "Foglift",
@@ -571,6 +583,12 @@
       "url": "https://github.com/vladIDH/readable-by-ai",
       "description": "Open-source checker for AI crawler access, JS-only content and schema. 🔓",
       "category": "AI Visibility and GEO"
+    },
+    {
+      "name": "RenderSwap",
+      "url": "https://brightlabs.app/apps/renderswap/",
+      "description": "Hosted prerender service for React, Vue and Angular sites. Serves full HTML to search and AI crawlers. 💵",
+      "category": "Performance and Speed"
     },
     {
       "name": "Robots.txt Tester",
