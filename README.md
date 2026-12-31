@@ -10,6 +10,7 @@
 
 ## **Analysis and Site Auditing**
 - [AnswerLens](https://app.sfdj.net/) - Audits pages for AI answer-engine visibility. 💵
+- [Arabic SEO Checker](https://github.com/sonoa-agency/arabic-seo-checker) - Open-source checker for Arabic pages: RTL direction, hreflang/x-default, Arabic title and description length, canonical, noindex. 🔓
 - [Broken Link Checker](https://broken-links-checker.com/) - Chrome extension to find broken links on a page or across a whole site. 💵
 - [Bulk Redirect Checker](https://bealinawaz.com/tools/redirect-checker/) - Free tool that checks up to 100 URLs at once for 404s, 302s, redirect chains and loops, with CSV export. 🆓
 - [CrakSEO Search Console MCP](https://docs.crakseo.com/mcp-servers/search-console) - Free MCP server exposing Google Search Console and Bing Webmaster data to AI agents. 🆓
