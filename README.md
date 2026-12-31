@@ -141,6 +141,7 @@
 - [Formgong Review Schema Generator](https://formgong.com/en/tools/review-schema-generator/) - Free JSON-LD review schema generator. 🆓
 - [GeoImageTagger](https://geoimagetagger.com/) - AI photo geotagging and EXIF metadata for local SEO. 💵
 - [Google Rich Results Test](https://search.google.com/test/rich-results) - Test your microdata markup and see examples. 🆓
+- [Kinetix ScholarlyArticle Schema Generator](https://kinetix.software/tools/scholarly-article-schema) - Free browser-based generator for ScholarlyArticle JSON-LD and Google Scholar citation_* meta tags, with DOI lookup via Crossref. 🆓
 - [nextjs-jsonld-schema](https://github.com/Aghefendi/nextjs-jsonld-schema) - Next.js library for JSON-LD structured data. 🔓
 - [ogimg.xyz](https://ogimg.xyz/) - Open Graph image generation API. 💵
 - [OmniSEO Tools](https://omniseotools.com) - 45 free client-side SEO, meta and schema utilities. 🆓
