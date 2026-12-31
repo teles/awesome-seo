@@ -1,8 +1,8 @@
 {
   "title": "Awesome SEO",
   "description": "A curated list of SEO tools",
-  "lastUpdated": "2026-12-30T00:23:41.463Z",
-  "totalTools": 128,
+  "lastUpdated": "2026-12-31T12:07:17.047Z",
+  "totalTools": 121,
   "categories": [
     "AI Visibility and GEO",
     "Accessibility and Compliance",
@@ -17,7 +17,7 @@
     {
       "name": "Aarunya Schema Generator",
       "url": "https://aarunyaapps.com/schema-generator",
-      "description": "JSON-LD schema generator. 💵",
+      "description": "JSON-LD schema generator. 🆓",
       "category": "Rich Snippets and Structured Data"
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "BotView",
       "url": "https://botview.app/",
-      "description": "Free AI crawler access checker and AI-answer recommendation tool. 🆓",
+      "description": "Free AI crawler access checker, with paid AI-answer recommendation reviews. 💵",
       "category": "AI Visibility and GEO"
     },
     {
@@ -201,12 +201,6 @@
       "category": "Keyword and Competitor Research"
     },
     {
-      "name": "FAQ Schema Generator",
-      "url": "https://foxmaya.com/tools/faq-schema-generator",
-      "description": "Instantly generate FAQ structured data to improve your click-through rate. 🆓",
-      "category": "Rich Snippets and Structured Data"
-    },
-    {
       "name": "Foglift",
       "url": "https://foglift.io",
       "description": "SEO and GEO analyzer with monitoring, API, CLI and MCP. 💵",
@@ -247,12 +241,6 @@
       "url": "https://github.com/iliasabk/geolint",
       "description": "\"ESLint for AI search\": audits AI-crawler access, llms.txt, schema and citability. 🔓",
       "category": "AI Visibility and GEO"
-    },
-    {
-      "name": "Google Mobile Friendly Test",
-      "url": "https://www.google.com/webmasters/tools/mobile-friendly",
-      "description": "Test your site’s mobile compatibility according to Google. 🆓",
-      "category": "Performance and Speed"
     },
     {
       "name": "Google PageSpeed Insights",
@@ -303,22 +291,10 @@
       "category": "AI Visibility and GEO"
     },
     {
-      "name": "IMVASA SEO Audit",
-      "url": "https://seoaudit.imvasa.dev/free-seo-audit",
-      "description": "Free 210-check SEO audit covering technical, on-page, Core Web Vitals and AI readiness. 🆓",
-      "category": "Analysis and Site Auditing"
-    },
-    {
       "name": "IndexFox",
       "url": "https://indexfox.ai/",
       "description": "AI search visibility widget and monitoring for your brand. 💰",
       "category": "AI Visibility and GEO"
-    },
-    {
-      "name": "JSON-LD Schema Markup Generator",
-      "url": "https://www.jamesdflynn.com/json-ld-schema-generator/",
-      "description": "A utility to build schema markup using JSON-LD. 🆓",
-      "category": "Rich Snippets and Structured Data"
     },
     {
       "name": "Keywordtool.io",
@@ -365,13 +341,19 @@
     {
       "name": "LovedByAI",
       "url": "https://www.lovedby.ai/",
-      "description": "WordPress plugin that makes pages citable by AI search engines. 💰",
+      "description": "WordPress plugin that makes pages citable by AI search engines. 💵",
       "category": "AI Visibility and GEO"
     },
     {
       "name": "Manifold MCP",
       "url": "https://www.manifoldmcp.com",
       "description": "Free MCP server exposing 15+ SEO tools (rankings, backlinks, keywords, GSC) to AI agents. 🆓",
+      "category": "Analysis and Site Auditing"
+    },
+    {
+      "name": "Mavela SEO Audit",
+      "url": "https://mavela.app/free-seo-audit",
+      "description": "Free 210-check SEO audit covering technical, on-page, Core Web Vitals and AI readiness. 🆓",
       "category": "Analysis and Site Auditing"
     },
     {
@@ -412,7 +394,7 @@
     },
     {
       "name": "NotFair",
-      "url": "https://github.com/nowork-studio/NotFair",
+      "url": "https://github.com/nowork-studio/notfair-plugin",
       "description": "Open-source Claude Code skills for SEO, GEO and paid ads. 🔓",
       "category": "AI Visibility and GEO"
     },
@@ -521,7 +503,7 @@
     {
       "name": "RankProof",
       "url": "https://github.com/CometWeb-io/rankproof",
-      "description": "Open-source SERP visibility and backlink auditor using Bing, DuckDuckGo and Mojeek. 🔓",
+      "description": "Open-source backlink verifier that checks anchor, rel and placement, with an experimental domain audit. 🔓",
       "category": "Analysis and Site Auditing"
     },
     {
@@ -551,7 +533,7 @@
     {
       "name": "SchemaForge",
       "url": "https://schemaforge.thememend.com",
-      "description": "Validated JSON-LD schema generator. 💵",
+      "description": "Validated JSON-LD schema generator. 🆓",
       "category": "Rich Snippets and Structured Data"
     },
     {
@@ -565,12 +547,6 @@
       "url": "https://screpy.com/",
       "description": "AI-assisted SEO audits, crawling, rank tracking and monitoring. 💵",
       "category": "Analysis and Site Auditing"
-    },
-    {
-      "name": "SearchAttention",
-      "url": "https://searchattention.com",
-      "description": "Optimize your content for AI Search Engines like Google AI Overview, Perplexity or SearchGPT. 💵",
-      "category": "Content and Social Media"
     },
     {
       "name": "Sempite",
@@ -595,12 +571,6 @@
       "url": "https://github.com/testedmedia/seo-command-center",
       "description": "Self-hosted SEO platform built on the DataForSEO API. 🔓",
       "category": "Analysis and Site Auditing"
-    },
-    {
-      "name": "SEO for AI",
-      "url": "https://getseoforai.com/",
-      "description": "Audit and improve how AI search engines read and cite your site. 💵",
-      "category": "AI Visibility and GEO"
     },
     {
       "name": "seo-agent",
@@ -689,7 +659,7 @@
     {
       "name": "squirrelscan",
       "url": "https://squirrelscan.com/",
-      "description": "Website QA/audit CLI for coding agents, with 295+ rules and exact fixes. 🔓",
+      "description": "Website QA/audit CLI for coding agents, with 380+ rules and exact fixes. 🔓",
       "category": "Analysis and Site Auditing"
     },
     {
@@ -709,12 +679,6 @@
       "url": "https://github.com/spcaeo/toadstone",
       "description": "Open-source self-hosted SEO crawler with 220+ checks, JS rendering and MCP. 🔓",
       "category": "Analysis and Site Auditing"
-    },
-    {
-      "name": "toprank",
-      "url": "https://github.com/nowork-studio/toprank",
-      "description": "Open-source marketing and SEO skills for AI coding agents. 🔓",
-      "category": "AI Visibility and GEO"
     },
     {
       "name": "TrustYourWebsite",
@@ -754,7 +718,7 @@
     },
     {
       "name": "WebPageTest",
-      "url": "http://www.webpagetest.org/",
+      "url": "https://www.webpagetest.org/",
       "description": "Test your website’s performance and loading speed. 🆓",
       "category": "Performance and Speed"
     },
@@ -769,12 +733,6 @@
       "url": "https://www.woorank.com/pt/",
       "description": "Tests your website according to more than 70 SEO criteria. 💵",
       "category": "Analysis and Site Auditing"
-    },
-    {
-      "name": "WordPress GEO Optimizer",
-      "url": "https://github.com/henu-wang/wordpress-geo-optimizer",
-      "description": "WordPress plugin that adds GEO and structured-data signals. 🔓",
-      "category": "AI Visibility and GEO"
     },
     {
       "name": "ZensInk",
